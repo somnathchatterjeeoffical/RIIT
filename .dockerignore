@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+*.log
+*.bak
+data/backups/*
+uploads/photos/*
+uploads/docs/*
+uploads/college/*
+uploads/qr/*
+uploads/reg_cards/*
+data/*.sqlite-wal
+data/*.sqlite-shm

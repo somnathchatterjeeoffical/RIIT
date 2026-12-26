@@ -1,5 +1,24 @@
-# Object file
-*.o
+# Secrets & local environment
+.env
+.env.*
+!.env.example
 
-# Ada Library Information
-*.ali
+# Live SQLite database, WAL/SHM files & backups
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/backups/
+
+# User uploaded photos & documents
+uploads/photos/*
+uploads/docs/*
+uploads/college/*
+uploads/qr/*
+uploads/reg_cards/*
+!uploads/.gitkeep
+
+# Logs & OS junk
+*.log
+*.bak
+Thumbs.db
+.DS_Store

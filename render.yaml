@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: riit-cms
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health.php
+    autoDeploy: true
+    # Note: Render Free plan does not support Persistent Disk.
+    # SQLite DB and uploads use container filesystem (ephemeral on sleep/redeploy).
+    # For permanent storage, upgrade to plan: starter with a disk mounted at /var/data.
+    envVars:
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
